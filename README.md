@@ -20,11 +20,11 @@ An SQL-based database project developed for the Database Management Systems cour
 
 ## Team Members
 - Fabjan Troka — Project Coordinator
-- Elion Llapushi 
-- Eljor Feka
-- Kristian Keqaj
-- Suejd Sejrani
-- Bjorsi Fetau
+- Elion Llapushi - Team Member nr 1
+- Eljor Feka - Team Member nr 2
+- Kristian Keqaj - Team Member nr 3
+- Suejd Sejrani - Team Member nr 4
+- Bjorsi Fetau - Team Member nr 5
 
 ## Course Information
 - **Course:** CEN 203 – Database Management Systems
